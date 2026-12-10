@@ -672,6 +672,56 @@ body::before {
   }
 }
 
+/* Short phones (iPhone SE and similar): trim further */
+@media (max-width: 767px) and (max-height: 740px) {
+  #consideration .story,
+  #decision .story,
+  #converted .story,
+  #retention .story {
+    font-size: 0.9375rem;
+    line-height: 1.35;
+  }
+
+  #consideration .story > p + p,
+  #decision .story > p + p,
+  #converted .story > p + p,
+  #retention .story > p + p {
+    margin-top: 0.35em;
+  }
+
+  #consideration .work-thumb {
+    aspect-ratio: 5 / 2;
+  }
+
+  #consideration .story {
+    font-size: 0.875rem;
+  }
+
+  #consideration .work-card {
+    width: min(64vw, 260px);
+  }
+
+  #consideration .work-card figcaption {
+    padding: 0.5rem 0.75rem;
+  }
+
+  #consideration .work-card figcaption > span:nth-child(2) {
+    font-size: 1rem;
+  }
+
+  #consideration .work-card figcaption > span:nth-child(3) {
+    display: none;
+  }
+
+  #decision .flip-photo {
+    height: 29svh;
+  }
+
+  #retention [class*='h-[min(56svh'] {
+    height: 38svh;
+  }
+}
+
 /* Photo strip and its slider */
 .photo-strip {
   scrollbar-width: none;
