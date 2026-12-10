@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import { STAGES } from './content'
 import { initScroll, scrollToId } from './lib/scroll'
-import ABToggle from './components/ABToggle'
 import FunnelProgress from './components/FunnelProgress'
 import HeatTrail from './components/HeatTrail'
 import Loader from './components/Loader'
@@ -28,17 +27,8 @@ function initialVariant() {
 export default function App() {
   const [variant, setVariant] = useState(initialVariant)
   const [labOpen, setLabOpen] = useState(false)
-  // Wiggle the A/B switch until the visitor has tried it once.
-  const [nudge, setNudge] = useState(() => {
-    try {
-      return !localStorage.getItem('funnel-toggled')
-    } catch {
-      return true
-    }
-  })
   const switchVariant = (v) => {
     setVariant(v)
-    setNudge(false)
     try {
       localStorage.setItem('funnel-toggled', '1')
     } catch {}
@@ -46,7 +36,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.dataset.variant = variant
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', variant === 'b' ? '#003049' : '#fdf0d5')
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', variant === 'b' ? '#02111c' : '#eef2f7')
     try {
       localStorage.setItem(KEY, variant)
     } catch {}
@@ -69,7 +59,6 @@ export default function App() {
               ↓
             </span>
           </button>
-          <ABToggle variant={variant} onChange={switchVariant} nudge={nudge} />
         </nav>
       </header>
 

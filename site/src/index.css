@@ -894,6 +894,19 @@ body::before {
   to { transform: scaleX(1); }
 }
 
+@keyframes loader-candy-drop {
+  0%   { opacity: 0; transform: translateY(-80px) rotate(-25deg) scale(0.6); }
+  60%  { opacity: 1; transform: translateY(8px) rotate(6deg) scale(1.08); }
+  78%  { transform: translateY(-4px) rotate(-2deg) scale(0.97); }
+  90%  { transform: translateY(2px) rotate(1deg) scale(1.01); }
+  100% { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+@keyframes loader-label-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 0.55; transform: none; }
+}
+
 /* The analytics button: reads as something that opens. The arrow chip nudges upward
    every few seconds and flips once the panel is open. */
 .lab-open {
