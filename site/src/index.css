@@ -3,13 +3,13 @@
 @tailwind utilities;
 
 :root {
-  --bg: #f2f1f8;
-  --ink: #0e0d1c;
-  --card: #fafafd;
-  --line: rgba(14, 13, 28, 0.1);
-  --muted: #6868a0;
-  --pop: #5b2de0;
-  --map-hover: #a78bfa;
+  --bg: #eef2f7;
+  --ink: #001829;
+  --card: #f6f9fc;
+  --line: rgba(0, 24, 41, 0.1);
+  --muted: #4d7c9c;
+  --pop: #c1121f;
+  --map-hover: #669bbc;
   --heat-blend: multiply;
   /* Room kept clear at the bottom of every screen on phones for the fixed progress bar.
      The bar grows by the phone's home-indicator inset, so this must grow with it. */
@@ -69,16 +69,16 @@
 }
 
 :root[data-variant='b'] {
-  --bg: #09090f;
-  --ink: #e2e1ec;
-  --card: #141420;
-  --line: rgba(226, 225, 236, 0.1);
-  --muted: #8a8aaa;
-  --pop: #a78bfa;
-  --map-hover: #e2e1ec;
+  --bg: #02111c;
+  --ink: #eef2f7;
+  --card: #082030;
+  --line: rgba(238, 242, 247, 0.1);
+  --muted: #7aadc8;
+  --pop: #e0505c;
+  --map-hover: #eef2f7;
   --heat-blend: screen;
-  /* Full-strength silver on void glares, so the shadow steps back */
-  --shadow: rgba(226, 225, 236, 0.6);
+  /* Full-strength chrome on void glares, so the shadow steps back */
+  --shadow: rgba(238, 242, 247, 0.6);
 }
 
 html {
@@ -155,8 +155,8 @@ body::before {
 /* The big headlines (Hey, Side projects, Say hi): one crisp offset in a pale tint of the palette. The same idea
    as the offset shadows on the buttons and cards, with no outline, blur or gradient. */
 .giant-3d {
-  --offset: #c0bcd8;
-  --offset-pop: #9b80e0;
+  --offset: #a9c7da;
+  --offset-pop: #e8b8b8;
   text-shadow: 0.04em 0.04em 0 var(--offset);
 }
 
@@ -166,8 +166,8 @@ body::before {
 }
 
 :root[data-variant='b'] .giant-3d {
-  --offset: #2d2560;
-  --offset-pop: #4a1e9a;
+  --offset: #154060;
+  --offset-pop: #5a1010;
 }
 
 /* The chapter headline: Side projects, Say hi. A step below the first screen's. */
