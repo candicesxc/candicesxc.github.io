@@ -109,10 +109,19 @@ html {
   }
 }
 
-/* Each chapter is exactly one screen tall; overflow is clipped so nothing bleeds out. */
+/* Each chapter fills at least one screen and grows when its content needs more. */
 .screen {
-  height: 100svh;
+  min-height: 100svh;
   overflow: clip;
+}
+
+/* A photo chapter stays one screen: the strip shrinks to fit what's left. */
+.screen:has(.photo-strip-photos) {
+  height: 100svh;
+}
+
+.photo-strip-photos {
+  min-height: 140px;
 }
 
 .chapter {
