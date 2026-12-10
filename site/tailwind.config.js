@@ -12,8 +12,8 @@ export default {
         pop: 'var(--pop)',
       },
       fontFamily: {
-        display: ['Namdhinggo', 'Georgia', 'serif'],
-        script: ['"Story Script"', 'cursive'],
+        display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+        script: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
         mono: ['"DM Mono"', 'ui-monospace', 'monospace'],
       },
     },

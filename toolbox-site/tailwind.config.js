@@ -7,15 +7,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: '#fdf0d5', // Papaya Whip
-        text: '#003049',       // Deep Space Blue
-        primary: '#780000',    // Molten Lava
-        secondary: '#669bbc',  // Steel Blue
-        accent: '#c1121f',     // Flag Red
-        surface: '#669bbc',    // Using Steel Blue for some surface/borders
+        background: '#09090f', // Deep void
+        text: '#e2e2ef',       // Cool white
+        primary: '#a78bfa',    // Electric violet — chrome highlight
+        secondary: '#c4c3de',  // Metallic silver
+        accent: '#7c3aed',     // Deep violet
+        surface: '#14141e',    // Dark surface
+        chrome: '#d4d3f0',     // Chrome sheen
       },
       fontFamily: {
-        heading: ['DynaPuff', 'cursive'],
+        heading: ['Space Grotesk', 'system-ui', 'sans-serif'],
         body: ['Lexend', 'sans-serif'],
       },
       fontSize: {

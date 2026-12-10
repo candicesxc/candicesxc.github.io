@@ -3,13 +3,13 @@
 @tailwind utilities;
 
 :root {
-  --bg: #fdf0d5;
-  --ink: #003049;
-  --card: #fffaf0;
-  --line: rgba(0, 48, 73, 0.16);
-  --muted: #3f6780;
+  --bg: #eef2f7;
+  --ink: #001829;
+  --card: #f6f9fc;
+  --line: rgba(0, 24, 41, 0.1);
+  --muted: #4d7c9c;
   --pop: #c1121f;
-  --map-hover: #f4a261;
+  --map-hover: #669bbc;
   --heat-blend: multiply;
   /* Room kept clear at the bottom of every screen on phones for the fixed progress bar.
      The bar grows by the phone's home-indicator inset, so this must grow with it. */
@@ -69,16 +69,16 @@
 }
 
 :root[data-variant='b'] {
-  --bg: #003049;
-  --ink: #fdf0d5;
-  --card: #0b4261;
-  --line: rgba(253, 240, 213, 0.2);
-  --muted: #9dbfd4;
-  --pop: #f4a261;
-  --map-hover: #fdf0d5;
+  --bg: #02111c;
+  --ink: #eef2f7;
+  --card: #082030;
+  --line: rgba(238, 242, 247, 0.1);
+  --muted: #7aadc8;
+  --pop: #e0505c;
+  --map-hover: #eef2f7;
   --heat-blend: screen;
-  /* A full-strength cream shadow glares on navy, so it steps back here */
-  --shadow: rgba(253, 240, 213, 0.72);
+  /* Full-strength chrome on void glares, so the shadow steps back */
+  --shadow: rgba(238, 242, 247, 0.6);
 }
 
 html {
@@ -125,7 +125,7 @@ html {
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: 'Namdhinggo', Georgia, serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-size: 1.0625rem;
   line-height: 1.45;
   -webkit-font-smoothing: antialiased;
@@ -146,7 +146,7 @@ body::before {
 }
 
 .giant {
-  font-family: 'Namdhinggo', Georgia, serif;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
   font-weight: 800;
   line-height: 1.02;
   letter-spacing: -0.02em;
@@ -155,8 +155,8 @@ body::before {
 /* The big headlines (Hey, Side projects, Say hi): one crisp offset in a pale tint of the palette. The same idea
    as the offset shadows on the buttons and cards, with no outline, blur or gradient. */
 .giant-3d {
-  --offset: #a9cbe0;
-  --offset-pop: #f4c9a0;
+  --offset: #a9c7da;
+  --offset-pop: #e8b8b8;
   text-shadow: 0.04em 0.04em 0 var(--offset);
 }
 
@@ -166,8 +166,8 @@ body::before {
 }
 
 :root[data-variant='b'] .giant-3d {
-  --offset: #2f6c91;
-  --offset-pop: #8f2b2b;
+  --offset: #154060;
+  --offset-pop: #5a1010;
 }
 
 /* The chapter headline: Side projects, Say hi. A step below the first screen's. */
@@ -245,7 +245,8 @@ body::before {
 
 /* Small script asides next to the big type */
 .note {
-  font-family: 'Story Script', cursive;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-style: italic;
   font-size: 22px;
   line-height: 1;
   color: var(--pop);
@@ -715,11 +716,11 @@ body::before {
   place-items: center;
   width: 30px;
   height: 30px;
-  border: var(--border) solid #003049;
+  border: var(--border) solid var(--ink);
   border-radius: 50%;
-  background: #fffaf0;
-  color: #003049;
-  box-shadow: 1.5px 1.5px 0 #003049;
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 1.5px 1.5px 0 var(--shadow);
 }
 
 .photo-arrow {
@@ -891,6 +892,19 @@ body::before {
 @keyframes loader-fill {
   from { transform: scaleX(0); }
   to { transform: scaleX(1); }
+}
+
+@keyframes loader-candy-drop {
+  0%   { opacity: 0; transform: translateY(-80px) rotate(-25deg) scale(0.6); }
+  60%  { opacity: 1; transform: translateY(8px) rotate(6deg) scale(1.08); }
+  78%  { transform: translateY(-4px) rotate(-2deg) scale(0.97); }
+  90%  { transform: translateY(2px) rotate(1deg) scale(1.01); }
+  100% { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+@keyframes loader-label-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 0.55; transform: none; }
 }
 
 /* The analytics button: reads as something that opens. The arrow chip nudges upward

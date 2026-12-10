@@ -26,7 +26,7 @@ function Navbar() {
   return (
     <motion.nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled || isMobileMenuOpen ? 'bg-background/95 backdrop-blur-md shadow-sm py-4' : 'bg-transparent py-6'
+        isScrolled || isMobileMenuOpen ? 'backdrop-blur-md py-4' : 'bg-transparent py-6'
       }`}
       initial={{ y: -100 }}
       animate={{ y: 0 }}
@@ -52,10 +52,10 @@ function Navbar() {
                 smooth={true}
                 duration={500}
                 offset={-100}
-                className="text-lg font-body font-bold text-text hover:text-primary cursor-pointer transition-colors relative group"
+                className="text-lg font-body font-medium text-secondary hover:text-chrome cursor-pointer transition-colors relative group"
               >
                 {link.name}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
               </Link>
             </li>
           ))}
