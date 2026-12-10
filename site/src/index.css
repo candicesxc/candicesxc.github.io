@@ -690,7 +690,11 @@ body::before {
   }
 
   #consideration .work-thumb {
-    aspect-ratio: 5 / 2;
+    aspect-ratio: 16 / 9;
+  }
+
+  #consideration .work-grid + div {
+    display: none;
   }
 
   #consideration .story {
