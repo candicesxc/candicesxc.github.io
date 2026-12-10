@@ -172,7 +172,7 @@ body::before {
 
 /* The chapter headline: Side projects, Say hi. A step below the first screen's. */
 .title {
-  font-size: clamp(2.75rem, 13vw, 3.75rem);
+  font-size: clamp(2.25rem, 10vw, 3.75rem);
 }
 
 @media (min-width: 768px) {

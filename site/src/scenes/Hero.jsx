@@ -53,7 +53,7 @@ export default function Hero() {
       <div className="chapter relative z-10 min-h-[100svh] justify-between gap-5 md:!pb-6">
         <div ref={copy} className="md:my-auto md:max-w-[68%]">
           <h1
-            className="giant giant-3d text-[min(15.4vw,4.4rem)] md:text-[min(7.4vw,13svh,7.5rem)]"
+            className="giant giant-3d text-[min(11vw,4.4rem)] md:text-[min(7.4vw,13svh,7.5rem)]"
             aria-label={`Hey! I'm ${PROFILE.first} ${PROFILE.last}.`}
           >
             <Letters text="Hey! I'm" popUntil={4} />
