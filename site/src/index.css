@@ -628,6 +628,50 @@ body::before {
   }
 }
 
+/* Phones: stages 02–05 are trimmed so each fits on one screen */
+@media (max-width: 767px) {
+  #consideration .story,
+  #decision .story,
+  #converted .story,
+  #retention .story {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  #consideration .story > p + p,
+  #decision .story > p + p,
+  #converted .story > p + p,
+  #retention .story > p + p {
+    margin-top: 0.5em;
+  }
+
+  #decision .chapter-split,
+  #converted .chapter-split {
+    gap: 1rem;
+  }
+
+  #decision .flip-photo {
+    height: min(40svh, 320px);
+  }
+
+  #converted .browser-side {
+    aspect-ratio: 16 / 8;
+  }
+
+  #consideration .work-thumb {
+    aspect-ratio: 16 / 9;
+  }
+
+  #consideration .work-card figcaption {
+    padding: 0.625rem 0.875rem;
+  }
+
+  #retention .world-map-mobile,
+  #retention [class*='h-[min(56svh'] {
+    height: min(44svh, 360px);
+  }
+}
+
 /* Photo strip and its slider */
 .photo-strip {
   scrollbar-width: none;
