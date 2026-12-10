@@ -95,7 +95,7 @@ export default function PhotoBar({ photos, from, to, samples }) {
       onKeyDown={stop}
       onFocus={stop}
       onMouseEnter={stop}
-      className="mt-[clamp(1.25rem,3.5svh,2.25rem)] flex shrink-0 flex-col"
+      className="mt-[clamp(1.25rem,3.5svh,2.25rem)] flex min-h-0 flex-1 flex-col"
     >
       <div
         ref={strip}

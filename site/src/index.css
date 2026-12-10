@@ -109,9 +109,9 @@ html {
   }
 }
 
-/* Each chapter fills at least one screen and grows when its content needs more. */
+/* Each chapter is exactly one screen tall; overflow is clipped so nothing bleeds out. */
 .screen {
-  min-height: 100svh;
+  height: 100svh;
   overflow: clip;
 }
 
@@ -630,19 +630,8 @@ body::before {
 }
 
 .photo-strip-photos {
-  height: clamp(190px, 33svh, 300px);
-}
-
-@media (min-width: 768px) {
-  .photo-strip-photos {
-    height: clamp(200px, 42svh, 480px);
-  }
-}
-
-@media (min-width: 768px) and (max-height: 780px) {
-  .photo-strip-photos {
-    height: clamp(180px, 37svh, 300px);
-  }
+  flex: 1;
+  min-height: 0;
 }
 
 /* Career samples: one frame, one caption, so four different formats read as a set */
